@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://github.com/Kayra0Z/ydt-preposition-listesi/releases"><img src="https://img.shields.io/github/downloads/Kayra0Z/ydt-preposition-listesi/total.svg?label=%C4%B0ndirme" alt="Toplam indirme sayısı"></a>
-  <a href="https://www.gnu.org/licenses/gpl-3.0"><img src="https://img.shields.io/badge/Lisans-GPLv3-blue.svg" alt="Lisans: GPLv3"></a>
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr"><img src="https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-blue.svg" alt="Lisans: CC BY-SA 4.0"></a>
 </p>
 
 Bu repo, YDT ve YDS'ye hazırlananlar için **250 kalıplık ücretsiz bir liste** içerir: EnglishAFL YDT ve YDS Preposition Listesi. 2018–2026 arasındaki tüm YDT ve YDS sınavlarındaki (28 sınav: 9 YDT, 19 YDS) **178 preposition sorusu** tek tek çıkarıldı. Sorularda çıkan her kullanım ve okuma parçalarında sık geçen isim ve sıfat kalıpları listede: due to, despite gibi şıklarda çıkan kalıplar, through + yol, by + miktar gibi anlamına göre seçilen kullanımlar ve impact on, responsible for gibi kelimeyle gelen preposition'lar. Her birinin Türkçe anlamı, bir örnek cümlesi ve sınavda kaç kez sorulduğu yazar.
@@ -20,7 +20,7 @@ Hazırlayan: Kayra Y. · [EnglishAFL](https://englishafl.site) · [Telegram kana
 
 ## In English
 
-A free list of 250 English prepositions and prepositional phrases for the YDT, YDS and YÖKDİL exams in Turkey. It is built from all 178 preposition questions in the 28 YDT and YDS papers from 2018 to 2026 (103 with prepositions as options, 75 with phrases such as "due to" and "despite"), plus the noun and adjective + preposition pairs that come up most in the reading passages. Each entry has its Turkish meaning, an example sentence and how many times it was asked. It comes as a PDF, TXT, CSV and an Anki deck, licensed under GPLv3. The searchable list is at [englishafl.site/sayfalar/ydt-preposition-listesi](https://englishafl.site/sayfalar/ydt-preposition-listesi/).
+A free list of 250 English prepositions and prepositional phrases for the YDT, YDS and YÖKDİL exams in Turkey. It is built from all 178 preposition questions in the 28 YDT and YDS papers from 2018 to 2026 (103 with prepositions as options, 75 with phrases such as "due to" and "despite"), plus the noun and adjective + preposition pairs that come up most in the reading passages. Each entry has its Turkish meaning, an example sentence and how many times it was asked. It comes as a PDF, TXT, CSV and an Anki deck, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The searchable list is at [englishafl.site/sayfalar/ydt-preposition-listesi](https://englishafl.site/sayfalar/ydt-preposition-listesi/).
 
 ## Liste hakkında
 
@@ -70,7 +70,11 @@ Okuma kaynakları ve Anki hakkında bilgiler [Telegram kanalımda](https://t.me/
 
 ## Ek bilgiler
 
-Dosyaları arkadaşlarınızla istediğiniz gibi paylaşabilirsiniz. Daha büyük ölçekli paylaşımlar için (sosyal medya gönderileri, ticari amaçlar vb.) bana ulaşıp listeyi kullanacağınızı bildirin. İzin için bir şartım yok, sadece kimlerin paylaştığını bilmek istiyorum.
+Dosyaları arkadaşlarınızla istediğiniz gibi paylaşabilirsiniz. Daha büyük ölçekte paylaşırsanız (sosyal medya gönderileri, ticari amaçlar vb.) bana haber verirseniz sevinirim. Şart değil, sadece kimlerin paylaştığını bilmek istiyorum.
+
+## Lisans
+
+Liste [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılıyor. Kaynak olarak EnglishAFL'i (englishafl.site) ve lisansı belirterek dosyaları kopyalayabilir, basıp dağıtabilir ve değiştirebilirsiniz. Değiştirdiğiniz bir sürümü paylaşırken neyi değiştirdiğinizi yazın ve aynı lisansı kullanın.
 
 ## İletişim
 
